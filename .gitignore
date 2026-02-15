@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Output folders
+maingp_decoded/
+maingp/
+archive/
+
+# Binary files
+*.wip
+*.tga
+*.png
+
+# Original files
+original/
